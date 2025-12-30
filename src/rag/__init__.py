@@ -1,0 +1,3 @@
+"""
+finance-rag-mini package.
+"""
